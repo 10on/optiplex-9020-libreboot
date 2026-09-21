@@ -1,0 +1,29 @@
+--- a/src/northbridge/intel/haswell/native_raminit/init_mpll.c
++++ b/src/northbridge/intel/haswell/native_raminit/init_mpll.c
+@@ -117,6 +117,15 @@
+ 	return 0;
+ }
+ 
++/*
++ * Never run the DRAM faster than this, even if every DIMM would allow it.
++ * Used on the Dell OptiPlex 9020 where 4 DIMMs (2 DPC) have too little
++ * receive-enable margin at DDR3-1600. TCK_666MHZ = DDR3-1333.
++ */
++#ifndef DRAM_TCK_FLOOR
++#define DRAM_TCK_FLOOR	TCK_666MHZ
++#endif
++
+ static enum raminit_status find_cas_tck(struct sysinfo *ctrl)
+ {
+ 	/** TODO: Honor all possible PLL_REF100_CFG values **/
+@@ -126,6 +135,10 @@
+ 
+ 	uint8_t selected_cas;
+ 	while (true) {
++		/* Cap the DRAM frequency (a larger tCK is a slower clock) */
++		if (ctrl->tCK < DRAM_TCK_FLOOR)
++			ctrl->tCK = DRAM_TCK_FLOOR;
++
+ 		/* Round tCK up so that it is a multiple of either 133 or 100 MHz */
+ 		normalize_tck(ctrl, pll_ref100);
+ 		if (!ctrl->tCK) {
