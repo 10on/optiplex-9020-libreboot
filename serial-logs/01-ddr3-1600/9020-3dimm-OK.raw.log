@@ -1,0 +1,766 @@
+# listening /dev/cu.usbserial-131210 115200 8N1, start 20:06:41
+ø[0m
+[0m
+[1m[NOTE ]  coreboot-26.01rev1 Thu Feb 26 01:49:45 UTC 2026 x86_32 bootblock starting (log level: 7)...[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'fallback/romstage' @0xf980 size 0x19640 in mcache @0xff7e0e8c[0m
+[0m[DEBUG]  BS: bootblock times (exec / console): total (unknown) / 23 ms[0m
+[0m
+[0m
+[1m[NOTE ]  coreboot-26.01rev1 Thu Feb 26 01:49:45 UTC 2026 x86_32 romstage starting (log level: 7)...[0m
+[0m[DEBUG]  Disabling Watchdog reboot... done.[0m
+[0m[DEBUG]  SMBus controller enabled[0m
+[0m[DEBUG]  Setting up static northbridge registers... done.[0m
+[0m[DEBUG]  Started PEG10 link training.[0m
+[0m[DEBUG]  Initializing IGD...[0m
+[0m[DEBUG]  Back from haswell_early_initialization()[0m
+[0m[DEBUG]  CPU id(306c3) ucode:00000028 Intel(R) Core(TM) i3-4150 CPU @ 3.50GHz[0m
+[0m[DEBUG]  AES supported, TXT NOT supported, VT supported[0m
+[0m[DEBUG]  PCH type: Q87, device id: 8c4e, rev id 5[0m
+[0m[DEBUG]  Starting native platform initialisation[0m
+[0m[INFO ]  Intel ME early init[0m
+[0m[INFO ]  Intel ME firmware is ready[0m
+[0m[DEBUG]  ME: Checking whether CPU was replaced... not replaced[0m
+[0m[DEBUG]  HSIO lane owner: 0x04[0m
+[0m[DEBUG]  SATA port enables: 0x3f[0m
+[0m[DEBUG]  USB2 port 0 => disabled[0m
+[0m[DEBUG]  USB2 port 1 => disabled[0m
+[0m[DEBUG]  USB2 port 2 => mapped to OC pin 1[0m
+[0m[DEBUG]  USB2 port 3 => mapped to OC pin 2[0m
+[0m[DEBUG]  USB2 port 4 => mapped to OC pin 3[0m
+[0m[DEBUG]  USB2 port 5 => mapped to OC pin 3[0m
+[0m[DEBUG]  USB2 port 6 => mapped to OC pin 0[0m
+[0m[DEBUG]  USB2 port 7 => mapped to OC pin 0[0m
+[0m[DEBUG]  USB2 port 8 => mapped to OC pin 4[0m
+[0m[DEBUG]  USB2 port 9 => mapped to OC pin 4[0m
+[0m[DEBUG]  USB2 port 10 => mapped to OC pin 5[0m
+[0m[DEBUG]  USB2 port 11 => mapped to OC pin 5[0m
+[0m[DEBUG]  USB2 port 12 => mapped to OC pin 6[0m
+[0m[DEBUG]  USB2 port 13 => Invalid OC pin 7 for USB2 port 13[0m
+[0m
+[0m[DEBUG]  USB3 port 0 => mapped to OC pin 6[0m
+[0m[DEBUG]  USB3 port 1 => mapped to OC pin 7[0m
+[0m[DEBUG]  USB3 port 2 => disabled[0m
+[0m[DEBUG]  USB3 port 3 => disabled[0m
+[0m[DEBUG]  USB3 port 4 => mapped to OC pin 1[0m
+[0m[DEBUG]  USB3 port 5 => mapped to OC pin 2[0m
+[0m
+[0m[DEBUG]  Retraining DMI at Gen2 speeds...[0m
+[0m[DEBUG]  DMI: Running at Gen1 x4[0m
+[0m[DEBUG]  DMI: Running at Gen1 x4[0m
+[0m[INFO ]  DMI: Running at Gen2 x4[0m
+[0m[DEBUG]  Programming SA  DMI VC/TC mappings...[0m
+[0m[DEBUG]  Programming PCH DMI VC/TC mappings...[0m
+[0m[DEBUG]  Waiting for PCH DMI VC negotiation... done![0m
+[0m[DEBUG]  Waiting for SA  DMI VC negotiation... done![0m
+[0m[DEBUG]  FMAP: area RW_MRC_CACHE found @ 400000 (65536 bytes)[0m
+[0m[INFO ]  Using cached memory parameters[0m
+[0m[DEBUG]  MPLL busy... done in 13 us[0m
+[0m[DEBUG]  MPLL frequency is set to: 800 MHz (period: 1250000 femtoseconds)[0m
+[0m[DEBUG]  Quadrature clock period: 625 picoseconds[0m
+[0m[DEBUG]  ME: Requested 0MB UMA[0m
+[0m[DEBUG]  Waiting for mc_init_done acknowledgement... DONE![0m
+[0m[DEBUG]  memcfg DDR3 clock 1600 MHz[0m
+[0m[DEBUG]  memcfg channel assignment: A: 1, B  0, C  2[0m
+[0m[DEBUG]  memcfg channel[0] config (00620020):[0m
+[0m[DEBUG]     ECC inactive[0m
+[0m[DEBUG]     enhanced interleave mode on[0m
+[0m[DEBUG]     rank interleave on[0m
+[0m[DEBUG]     DIMMA 8192 MB width x8 or x32 dual rank, selected[0m
+[0m[DEBUG]     DIMMB 0 MB width x8 or x32 single rank[0m
+[0m[DEBUG]  memcfg channel[1] config (00662020):[0m
+[0m[DEBUG]     ECC inactive[0m
+[0m[DEBUG]     enhanced interleave mode on[0m
+[0m[DEBUG]     rank interleave on[0m
+[0m[DEBUG]     DIMMA 8192 MB width x8 or x32 dual rank, selected[0m
+[0m[DEBUG]     DIMMB 8192 MB width x8 or x32 dual rank[0m
+[0m[DEBUG]  ME: Requested 0MB UMA[0m
+[0m[DEBUG]  ME: FW Partition Table      : OK[0m
+[0m[DEBUG]  ME: Bringup Loader Failure  : NO[0m
+[0m[DEBUG]  ME: Firmware Init Complete  : NO[0m
+[0m[DEBUG]  ME: Manufacturing Mode      : YES[0m
+[0m[DEBUG]  ME: Boot Options Present    : NO[0m
+[0m[DEBUG]  ME: Update In Progress      : NO[0m
+[0m[DEBUG]  ME: Current Working State   : Initializing[0m
+[0m[DEBUG]  ME: Current Operation State : Bring up[0m
+[0m[DEBUG]  ME: Current Operation Mode  : Debug[0m
+[0m[DEBUG]  ME: Error Code              : No Error[0m
+[0m[DEBUG]  ME: Progress Phase          : BUP Phase[0m
+[0m[DEBUG]  ME: Power Management Event  : Clean Moff->Mx wake[0m
+[0m[DEBUG]  ME: Progress Phase State    : 0x4d[0m
+[0m[DEBUG]  CBMEM:[0m
+[0m[DEBUG]  IMD: root @ 0x7f7ff000 254 entries.[0m
+[0m[DEBUG]  IMD: root @ 0x7f7fec00 62 entries.[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[DEBUG]  FMAP: area RW_MRC_CACHE found @ 400000 (65536 bytes)[0m
+[0m[DEBUG]  MRC: Checking cached data update for 'RW_MRC_CACHE'.[0m
+[0m[DEBUG]  flash size 0x2800000 bytes[0m
+[0m[INFO ]  SF: Detected 00 0000 with sector size 0x1000, total 0x2800000[0m
+[7m[ERROR]  SF size 0x2800000 does not correspond to CONFIG_ROM_SIZE 0xc00000!![0m
+[0m[DEBUG]  MRC: 'RW_MRC_CACHE' does not need update.[0m
+[0m[DEBUG]  SMM Memory Map[0m
+[0m[DEBUG]  SMRAM       : 0x7f800000 0x800000[0m
+[0m[DEBUG]   Subregion 0: 0x7f800000 0x300000[0m
+[0m[DEBUG]   Subregion 1: 0x7fb00000 0x100000[0m
+[0m[DEBUG]   Subregion 2: 0x7fc00000 0x400000[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'fallback/postcar' @0x4a2c0 size 0x5aa8 in mcache @0xff7e1064[0m
+[0m[DEBUG]  Loading module at 0x7f7ce000 with entry 0x7f7ce031. filesize: 0x5748 memsize: 0xba70[0m
+[0m[DEBUG]  Processing 200 relocs. Offset value of 0x7d7ce000[0m
+[0m[DEBUG]  BS: romstage times (exec / console): total (unknown) / 472 ms[0m
+[0m
+[0m
+[1m[NOTE ]  coreboot-26.01rev1 Thu Feb 26 01:49:45 UTC 2026 x86_32 postcar starting (log level: 7)...[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'fallback/ramstage' @0x29040 size 0x1d517 in mcache @0x7f7dd0ec[0m
+[0m[DEBUG]  Loading module at 0x7f684000 with entry 0x7f684000. filesize: 0x39400 memsize: 0x1485f0[0m
+[0m[DEBUG]  Processing 4135 relocs. Offset value of 0x7b684000[0m
+[0m[DEBUG]  BS: postcar times (exec / console): total (unknown) / 38 ms[0m
+[0m
+[0m
+[1m[NOTE ]  coreboot-26.01rev1 Thu Feb 26 01:49:45 UTC 2026 x86_32 ramstage starting (log level: 7)...[0m
+[0m[DEBUG]  Normal boot[0m
+[0m[INFO ]  Enumerating buses...[0m
+[0m[DEBUG]  Root Device scanning...[0m
+[0m[DEBUG]  CPU_CLUSTER: 0 enabled[0m
+[0m[DEBUG]  DOMAIN: 00000000 enabled[0m
+[0m[DEBUG]  DOMAIN: 00000000 scanning...[0m
+[0m[DEBUG]  PCI: pci_scan_bus for segment group 00 bus 00[0m
+[0m[DEBUG]  PCI: 00:00:00.0 [8086/0c00] enabled[0m
+[0m[DEBUG]  PCI: 00:00:01.0 [8086/0c01] enabled[0m
+[0m[DEBUG]  PCI: 00:00:02.0 [8086/041e] enabled[0m
+[0m[DEBUG]  PCI: 00:00:03.0 [8086/0c0c] enabled[0m
+[0m[DEBUG]  PCI: 00:00:14.0 [8086/8c31] enabled[0m
+[0m[DEBUG]  PCI: 00:00:16.0 [8086/8c3a] enabled[0m
+[0m[DEBUG]  PCI: 00:00:16.1: Disabling device[0m
+[0m[DEBUG]  PCI: 00:00:16.2: Disabling device[0m
+[0m[INFO ]  PCI: Static device PCI: 00:00:16.3 not found, disabling it.[0m
+[0m[DEBUG]  PCI: 00:00:19.0 [8086/153a] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1a.0 [8086/8c2d] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 [8086/8c20] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 [8086/8c10] disabled[0m
+[0m[DEBUG]  PCI: 00:00:1c.1 [8086/8c12] disabled[0m
+[0m[DEBUG]  PCI: 00:00:1c.2 [8086/8c14] disabled[0m
+[0m[DEBUG]  PCI: 00:00:1c.3 [8086/8c16] disabled[0m
+[0m[DEBUG]  Adjusted number of PCIe root ports to 5 as per strpfusecfg2[0m
+[0m[DEBUG]  PCIe Root Port 5 ASPM is disabled[0m
+[0m[DEBUG]  PCI: 00:00:1c.0: Disabling device[0m
+[0m[DEBUG]  PCI: 00:00:1c.1: Disabling device[0m
+[0m[DEBUG]  PCI: 00:00:1c.2: Disabling device[0m
+[0m[DEBUG]  PCI: 00:00:1c.3: Disabling device[0m
+[0m[DEBUG]  PCH: PCIe map 1c.4 -> 1c.0[0m
+[0m[DEBUG]  PCH: PCIe map 1c.0 -> 1c.1[0m
+[0m[DEBUG]  PCH: PCIe map 1c.1 -> 1c.2[0m
+[0m[DEBUG]  PCH: PCIe map 1c.2 -> 1c.3[0m
+[0m[DEBUG]  PCH: PCIe map 1c.3 -> 1c.4[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 [8086/8c18] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1d.0 [8086/8c26] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 [8086/8c4e] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 [8086/8c00] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 [8086/8c22] enabled[0m
+[0m[DEBUG]  PCI: 00:00:1f.5: Disabling device[0m
+[0m[DEBUG]  PCI: 00:00:1f.5 [8086/8c08] disabled[0m
+[0m[DEBUG]  PCI: 00:00:1f.6: Disabling device[0m
+[1;4m[WARN ]  PCI: Leftover static devices:[0m
+[1;4m[WARN ]  PCI: 00:00:16.1[0m
+[1;4m[WARN ]  PCI: 00:00:16.2[0m
+[1;4m[WARN ]  PCI: 00:00:16.3[0m
+[1;4m[WARN ]  PCI: 00:00:1c.5[0m
+[1;4m[WARN ]  PCI: 00:00:1c.6[0m
+[1;4m[WARN ]  PCI: 00:00:1c.7[0m
+[1;4m[WARN ]  PCI: 00:00:1f.6[0m
+[1;4m[WARN ]  PCI: Check your devicetree.cb.[0m
+[0m[DEBUG]  PCI: 00:00:01.0 scanning...[0m
+[0m[DEBUG]  PCI: pci_scan_bus for segment group 00 bus 01[0m
+[0m[INFO ]  PCI: 00:00:01.0: Setting Max_Payload_Size to 256 for devices under this root port[0m
+[0m[DEBUG]  scan_bus: bus PCI: 00:00:01.0 finished in 14 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 scanning...[0m
+[0m[DEBUG]  PCI: pci_scan_bus for segment group 00 bus 02[0m
+[0m[INFO ]  PCI: 00:00:1c.0: Setting Max_Payload_Size to 128 for devices under this root port[0m
+[0m[DEBUG]  scan_bus: bus PCI: 00:00:1c.0 finished in 14 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 scanning...[0m
+[0m[DEBUG]  PNP: 002e.0 enabled[0m
+[0m[DEBUG]  PNP: 002e.1 enabled[0m
+[0m[DEBUG]  PNP: 002e.7 enabled[0m
+[0m[DEBUG]  PNP: 002e.8 disabled[0m
+[0m[DEBUG]  PNP: 002e.c enabled[0m
+[0m[DEBUG]  PNP: 002e.a enabled[0m
+[0m[DEBUG]  PNP: 002e.b disabled[0m
+[0m[DEBUG]  PNP: 002e.11 disabled[0m
+[0m[INFO ]  Found TPM 1.2 ST33ZP24 (0x0000) by ST Microelectronics (0x104a)[0m
+[0m[DEBUG]  PNP: 0c31.0 enabled[0m
+[0m[DEBUG]  scan_bus: bus PCI: 00:00:1f.0 finished in 37 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 scanning...[0m
+[0m[DEBUG]  scan_bus: bus PCI: 00:00:1f.3 finished in 0 msecs[0m
+[0m[DEBUG]  scan_bus: bus DOMAIN: 00000000 finished in 306 msecs[0m
+[0m[DEBUG]  scan_bus: bus Root Device finished in 324 msecs[0m
+[0m[INFO ]  done[0m
+[0m[DEBUG]  BS: BS_DEV_ENUMERATE run times (exec / console): 0 / 339 ms[0m
+[0m[DEBUG]  found VGA at PCI: 00:00:02.0[0m
+[0m[DEBUG]  Setting up VGA for PCI: 00:00:02.0[0m
+[0m[DEBUG]  Setting PCI_BRIDGE_CTL_VGA for bridge DOMAIN: 00000000[0m
+[0m[DEBUG]  Setting PCI_BRIDGE_CTL_VGA for bridge Root Device[0m
+[0m[INFO ]  Allocating resources...[0m
+[0m[INFO ]  Reading resources...[0m
+[0m[DEBUG]  mc_add_fixed_mmio_resources: Adding MCHBAR @ 48 0xfed10000-0xfed17fff.[0m
+[0m[DEBUG]  mc_add_fixed_mmio_resources: Adding DMIBAR @ 68 0xfed18000-0xfed18fff.[0m
+[0m[DEBUG]  mc_add_fixed_mmio_resources: Adding EPBAR @ 40 0xfed19000-0xfed19fff.[0m
+[0m[DEBUG]  mc_add_fixed_mmio_resources: Adding GDXCBAR @ 5420 0xfed84000-0xfed84fff.[0m
+[0m[DEBUG]  mc_add_fixed_mmio_resources: Adding EDRAMBAR @ 5408 0xfed80000-0xfed83fff.[0m
+[0m[DEBUG]  Adding PCIe enhanced config space BAR 0xf0000000-0xf4000000.[0m
+[0m[DEBUG]  MC MAP: TOM: 0x600000000[0m
+[0m[DEBUG]  MC MAP: TOUUD: 0x67be00000[0m
+[0m[DEBUG]  MC MAP: MESEG_BASE: 0x7ffff00000[0m
+[0m[DEBUG]  MC MAP: MESEG_LIMIT: 0xfffff[0m
+[0m[DEBUG]  MC MAP: REMAP_BASE: 0x600000000[0m
+[0m[DEBUG]  MC MAP: REMAP_LIMIT: 0x67bdfffff[0m
+[0m[DEBUG]  MC MAP: TOLUD: 0x84200000[0m
+[0m[DEBUG]  MC MAP: BGSM: 0x80000000[0m
+[0m[DEBUG]  MC MAP: BDSM: 0x80200000[0m
+[0m[DEBUG]  MC MAP: TSEGMB: 0x7f800000[0m
+[0m[DEBUG]  MC MAP: GGC: 0x211[0m
+[0m[DEBUG]  MC MAP: DPR: 0x7f800001[0m
+[0m[INFO ]  Available memory above 4GB: 22462M[0m
+[0m[INFO ]  Done reading resources.[0m
+[0m[INFO ]  === Resource allocator: DOMAIN: 00000000 - Pass 1 (relative placement) ===[0m
+[0m[INFO ]  === Resource allocator: DOMAIN: 00000000 - Pass 2 (allocating resources) ===[0m
+[0m[DEBUG]  DOMAIN: 00000000 io: base: 0 size: 0 align: 0 gran: 0 limit: ffff[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:1f.0 00 base 00000000 limit 00000fff io (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PNP: 002e.0 60 base 00000a00 limit 00000a0f io (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PNP: 002e.1 60 base 00000060 limit 00000060 io (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PNP: 002e.7 60 base 000003f8 limit 000003ff io (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PNP: 002e.c 60 base 0000002e limit 0000002f io (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PNP: 002e.a 60 base 00000a40 limit 00000a7f io (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:1f.3 20 base 00000400 limit 0000041f io (fixed)[0m
+[0m[INFO ]   DOMAIN: 00000000: Resource ranges:[0m
+[0m[INFO ]   * Base: 1000, Size: f000, Tag: 100[0m
+[0m[DEBUG]    PCI: 00:00:02.0 20 *  [0xffc0 - 0xffff] limit: ffff io[0m
+[0m[DEBUG]    PCI: 00:00:19.0 18 *  [0xffa0 - 0xffbf] limit: ffbf io[0m
+[0m[DEBUG]    PCI: 00:00:1f.2 20 *  [0xff80 - 0xff9f] limit: ff9f io[0m
+[0m[DEBUG]    PCI: 00:00:1f.2 10 *  [0xff78 - 0xff7f] limit: ff7f io[0m
+[0m[DEBUG]    PCI: 00:00:1f.2 18 *  [0xff70 - 0xff77] limit: ff77 io[0m
+[0m[DEBUG]    PCI: 00:00:1f.2 14 *  [0xff6c - 0xff6f] limit: ff6f io[0m
+[0m[DEBUG]    PCI: 00:00:1f.2 1c *  [0xff68 - 0xff6b] limit: ff6b io[0m
+[0m[DEBUG]  DOMAIN: 00000000 io: base: 0 size: 0 align: 0 gran: 0 limit: ffff done[0m
+[0m[DEBUG]  DOMAIN: 00000000 mem: base: 7f800000 size: 0 align: 0 gran: 0 limit: efffffff[0m
+[0m[DEBUG]  DOMAIN: 00000000 mem: base: 100000000 size: 0 align: 0 gran: 0 limit: 7fffffffff[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 48 base fed10000 limit fed17fff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 68 base fed18000 limit fed18fff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 40 base fed19000 limit fed19fff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 5420 base fed84000 limit fed84fff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 5408 base fed80000 limit fed83fff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 60 base f0000000 limit f3ffffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 00 base 00000000 limit 0009ffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 01 base 000a0000 limit 000bffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 02 base 000c0000 limit 000fffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 03 base 00100000 limit 7f7fffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 04 base 7f800000 limit 7fffffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 05 base 80000000 limit 841fffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:00.0 06 base 100000000 limit 67bdfffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PCI: 00:00:1f.0 31fe base fec00000 limit ffffffff mem (fixed)[0m
+[0m[DEBUG]   avoid_fixed_resources: PNP: 0c31.0 00 base fed40000 limit fed44fff mem (fixed)[0m
+[0m[INFO ]   DOMAIN: 00000000: Resource ranges:[0m
+[0m[INFO ]   * Base: 84200000, Size: 6be00000, Tag: 200[0m
+[0m[INFO ]   * Base: 67be00000, Size: 7984200000, Tag: 200[0m
+[0m[DEBUG]    PCI: 00:00:02.0 18 *  [0xe0000000 - 0xefffffff] limit: efffffff prefmem[0m
+[0m[DEBUG]    PCI: 00:00:02.0 10 *  [0xdfc00000 - 0xdfffffff] limit: dfffffff mem[0m
+[0m[DEBUG]    PCI: 00:00:19.0 10 *  [0xdfbe0000 - 0xdfbfffff] limit: dfbfffff mem[0m
+[0m[DEBUG]    PCI: 00:00:14.0 10 *  [0xdfbd0000 - 0xdfbdffff] limit: dfbdffff mem[0m
+[0m[DEBUG]    PCI: 00:00:03.0 10 *  [0xdfbcc000 - 0xdfbcffff] limit: dfbcffff mem[0m
+[0m[DEBUG]    PCI: 00:00:1b.0 10 *  [0xdfbc8000 - 0xdfbcbfff] limit: dfbcbfff mem[0m
+[0m[DEBUG]    PCI: 00:00:19.0 14 *  [0xdfbc7000 - 0xdfbc7fff] limit: dfbc7fff mem[0m
+[0m[DEBUG]    PCI: 00:00:1f.2 24 *  [0xdfbc6000 - 0xdfbc67ff] limit: dfbc67ff mem[0m
+[0m[DEBUG]    PCI: 00:00:1a.0 10 *  [0xdfbc5000 - 0xdfbc53ff] limit: dfbc53ff mem[0m
+[0m[DEBUG]    PCI: 00:00:1d.0 10 *  [0xdfbc4000 - 0xdfbc43ff] limit: dfbc43ff mem[0m
+[0m[DEBUG]    PCI: 00:00:1f.3 10 *  [0xdfbc3000 - 0xdfbc30ff] limit: dfbc30ff mem[0m
+[0m[DEBUG]    PCI: 00:00:16.0 10 *  [0xdfbc2000 - 0xdfbc200f] limit: dfbc200f mem[0m
+[0m[DEBUG]  DOMAIN: 00000000 mem: base: 7f800000 size: 0 align: 0 gran: 0 limit: efffffff done[0m
+[0m[DEBUG]  DOMAIN: 00000000 mem: base: 100000000 size: 0 align: 0 gran: 0 limit: 7fffffffff done[0m
+[0m[INFO ]  === Resource allocator: DOMAIN: 00000000 - resource allocation complete ===[0m
+[0m[DEBUG]  PCI: 00:00:01.0 1c <- [0x000000000000ffff - 0x000000000000fffe] size 0x00000000 gran 0x0c seg 00 bus 01 io[0m
+[0m[DEBUG]  PCI: 00:00:01.0 24 <- [0xffffffffffffffff - 0xfffffffffffffffe] size 0x00000000 gran 0x14 seg 00 bus 01 prefmem[0m
+[0m[DEBUG]  PCI: 00:00:01.0 20 <- [0x00000000ffffffff - 0x00000000fffffffe] size 0x00000000 gran 0x14 seg 00 bus 01 mem[0m
+[0m[DEBUG]  PCI: 00:00:02.0 10 <- [0x00000000dfc00000 - 0x00000000dfffffff] size 0x00400000 gran 0x16 mem64[0m
+[0m[DEBUG]  PCI: 00:00:02.0 18 <- [0x00000000e0000000 - 0x00000000efffffff] size 0x10000000 gran 0x1c prefmem64[0m
+[0m[DEBUG]  PCI: 00:00:02.0 20 <- [0x000000000000ffc0 - 0x000000000000ffff] size 0x00000040 gran 0x06 io[0m
+[0m[DEBUG]  PCI: 00:00:03.0 10 <- [0x00000000dfbcc000 - 0x00000000dfbcffff] size 0x00004000 gran 0x0e mem64[0m
+[0m[DEBUG]  PCI: 00:00:14.0 10 <- [0x00000000dfbd0000 - 0x00000000dfbdffff] size 0x00010000 gran 0x10 mem64[0m
+[0m[DEBUG]  PCI: 00:00:16.0 10 <- [0x00000000dfbc2000 - 0x00000000dfbc200f] size 0x00000010 gran 0x04 mem64[0m
+[0m[DEBUG]  PCI: 00:00:19.0 10 <- [0x00000000dfbe0000 - 0x00000000dfbfffff] size 0x00020000 gran 0x11 mem[0m
+[0m[DEBUG]  PCI: 00:00:19.0 14 <- [0x00000000dfbc7000 - 0x00000000dfbc7fff] size 0x00001000 gran 0x0c mem[0m
+[0m[DEBUG]  PCI: 00:00:19.0 18 <- [0x000000000000ffa0 - 0x000000000000ffbf] size 0x00000020 gran 0x05 io[0m
+[0m[DEBUG]  PCI: 00:00:1a.0 10 <- [0x00000000dfbc5000 - 0x00000000dfbc53ff] size 0x00000400 gran 0x0a mem[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 10 <- [0x00000000dfbc8000 - 0x00000000dfbcbfff] size 0x00004000 gran 0x0e mem64[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 1c <- [0x000000000000ffff - 0x000000000000fffe] size 0x00000000 gran 0x0c seg 00 bus 02 io[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 24 <- [0xffffffffffffffff - 0xfffffffffffffffe] size 0x00000000 gran 0x14 seg 00 bus 02 prefmem[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 20 <- [0x00000000ffffffff - 0x00000000fffffffe] size 0x00000000 gran 0x14 seg 00 bus 02 mem[0m
+[0m[DEBUG]  PCI: 00:00:1d.0 10 <- [0x00000000dfbc4000 - 0x00000000dfbc43ff] size 0x00000400 gran 0x0a mem[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 10 <- [0x000000000000ff78 - 0x000000000000ff7f] size 0x00000008 gran 0x03 io[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 14 <- [0x000000000000ff6c - 0x000000000000ff6f] size 0x00000004 gran 0x02 io[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 18 <- [0x000000000000ff70 - 0x000000000000ff77] size 0x00000008 gran 0x03 io[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 1c <- [0x000000000000ff68 - 0x000000000000ff6b] size 0x00000004 gran 0x02 io[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 20 <- [0x000000000000ff80 - 0x000000000000ff9f] size 0x00000020 gran 0x05 io[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 24 <- [0x00000000dfbc6000 - 0x00000000dfbc67ff] size 0x00000800 gran 0x0b mem[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 10 <- [0x00000000dfbc3000 - 0x00000000dfbc30ff] size 0x00000100 gran 0x08 mem64[0m
+[0m[INFO ]  Done setting resources.[0m
+[0m[INFO ]  Done allocating resources.[0m
+[0m[DEBUG]  BS: BS_DEV_RESOURCES run times (exec / console): 1 / 822 ms[0m
+[0m[INFO ]  Enabling resources...[0m
+[0m[DEBUG]  PCI: 00:00:00.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:00.0 cmd <- 06[0m
+[0m[DEBUG]  PCI: 00:00:01.0 bridge ctrl <- 0013[0m
+[0m[DEBUG]  PCI: 00:00:01.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:01.0 cmd <- 00[0m
+[0m[DEBUG]  PCI: 00:00:02.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:02.0 cmd <- 03[0m
+[0m[DEBUG]  PCI: 00:00:03.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:03.0 cmd <- 02[0m
+[0m[DEBUG]  PCI: 00:00:14.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:14.0 cmd <- 102[0m
+[0m[DEBUG]  PCI: 00:00:16.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:16.0 cmd <- 02[0m
+[0m[DEBUG]  PCI: 00:00:19.0 subsystem <- 1028/05a4[0m
+[0m[DEBUG]  PCI: 00:00:19.0 cmd <- 103[0m
+[0m[DEBUG]  PCI: 00:00:1a.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1a.0 cmd <- 106[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 cmd <- 102[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 bridge ctrl <- 0013[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 cmd <- 00[0m
+[0m[DEBUG]  PCI: 00:00:1d.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1d.0 cmd <- 106[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 cmd <- 107[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 cmd <- 103[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 subsystem <- 1028/05a5[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 cmd <- 103[0m
+[0m[INFO ]  done.[0m
+[0m[DEBUG]  BS: BS_DEV_ENABLE run times (exec / console): 0 / 139 ms[0m
+[0m[INFO ]  Initializing devices...[0m
+[0m[DEBUG]  CPU_CLUSTER: 0 init[0m
+[0m[INFO ]  LAPIC 0x0 in XAPIC mode.[0m
+[0m[DEBUG]  MTRR: Physical address space:[0m
+[0m[DEBUG]  0x0000000000000000 - 0x000000000009ffff size 0x000a0000 type 6[0m
+[0m[DEBUG]  0x00000000000a0000 - 0x00000000000bffff size 0x00020000 type 0[0m
+[0m[DEBUG]  0x00000000000c0000 - 0x000000007fffffff size 0x7ff40000 type 6[0m
+[0m[DEBUG]  0x0000000080000000 - 0x00000000dfffffff size 0x60000000 type 0[0m
+[0m[DEBUG]  0x00000000e0000000 - 0x00000000efffffff size 0x10000000 type 1[0m
+[0m[DEBUG]  0x00000000f0000000 - 0x00000000ffffffff size 0x10000000 type 0[0m
+[0m[DEBUG]  0x0000000100000000 - 0x000000067bdfffff size 0x57be00000 type 6[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x250 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x258 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x259 0x0000000000000000[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x268 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x269 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x26a 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x26b 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x26c 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x26d 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x26e 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0: MTRR: Fixed MSR 0x26f 0x0606060606060606[0m
+[0m[DEBUG]  apic_id 0x0 setup mtrr for CPU physical address size: 39 bits[0m
+[0m[DEBUG]  MTRR: default type WB/UC MTRR counts: 4/5.[0m
+[0m[DEBUG]  MTRR: WB selected as default type.[0m
+[0m[DEBUG]  MTRR: 0 base 0x0000000080000000 mask 0x0000007fc0000000 type 0[0m
+[0m[DEBUG]  MTRR: 1 base 0x00000000c0000000 mask 0x0000007fe0000000 type 0[0m
+[0m[DEBUG]  MTRR: 2 base 0x00000000e0000000 mask 0x0000007ff0000000 type 1[0m
+[0m[DEBUG]  MTRR: 3 base 0x00000000f0000000 mask 0x0000007ff0000000 type 0[0m
+[0m
+[0m[DEBUG]  MTRR check[0m
+[0m[DEBUG]  Fixed MTRRs   : Enabled[0m
+[0m[DEBUG]  Variable MTRRs: Enabled[0m
+[0m
+[0m[DEBUG]  Initializing VR config.[0m
+[0m[DEBUG]  CPU has 2 cores, 4 threads enabled.[0m
+[0m[DEBUG]  Setting up SMI for CPU[0m
+[0m[INFO ]  Will perform SMM setup.[0m
+[0m[DEBUG]  microcode: sig=0x306c3 pf=0x2 revision=0x28[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'cpu_microcode_blob.bin' @0x80 size 0xf800 in mcache @0x7f7dd02c[0m
+[0m[INFO ]  CPU: Intel(R) Core(TM) i3-4150 CPU @ 3.50GHz.[0m
+[0m[INFO ]  LAPIC 0x0 in XAPIC mode.[0m
+[0m[DEBUG]  CPU: APIC: 00 enabled[0m
+[0m[DEBUG]  CPU: APIC: 01 enabled[0m
+[0m[DEBUG]  CPU: APIC: 02 enabled[0m
+[0m[DEBUG]  CPU: APIC: 03 enabled[0m
+[0m[DEBUG]  Loading module at 0x00030000 with entry 0x00030000. filesize: 0x178 memsize: 0x178[0m
+[0m[DEBUG]  Processing 16 relocs. Offset value of 0x00030000[0m
+[0m[DEBUG]  Attempting to start 3 APs[0m
+[0m[DEBUG]  Waiting for 10ms after sending INIT.[0m
+[0m[DEBUG]  Waiting for SIPI to complete...[0m
+[0m[INFO ]  LAPIC 0x1 in XAPIC mode.[0m
+[0m[DEBUG]  done.[0m
+[0m[INFO ]  AP: slot 1 apic_id 1, MCU rev: 0x00000028[0m
+[0m[DEBUG]  Waiting for SIPI to complete...[0m
+[0m[DEBUG]  done.[0m
+[0m[INFO ]  LAPIC 0x3 in XAPIC mode.[0m
+[0m[INFO ]  LAPIC 0x2 in XAPIC mode.[0m
+[0m[INFO ]  AP: slot 2 apic_id 3, MCU rev: 0x00000028[0m
+[0m[INFO ]  AP: slot 3 apic_id 2, MCU rev: 0x00000028[0m
+[0m[DEBUG]  Loading module at 0x00038000 with entry 0x00038000. filesize: 0x1a0 memsize: 0x1a0[0m
+[0m[DEBUG]  Processing 9 relocs. Offset value of 0x00038000[0m
+[0m[DEBUG]  smm_module_setup_stub: stack_top = 0x7f801000[0m
+[0m[DEBUG]  smm_module_setup_stub: per cpu stack_size = 0x400[0m
+[0m[DEBUG]  smm_module_setup_stub: runtime.smm_size = 0x10000[0m
+[0m[DEBUG]  SMM Module: stub loaded at 38000. Will call 0x7f6a4264[0m
+[0m[DEBUG]  Installing permanent SMM handler to 0x7f800000[0m
+[0m[DEBUG]  HANDLER      [0x7fafe000-0x7faff76f][0m
+[0m
+[0m[DEBUG]  CPU 0[0m
+[0m[DEBUG]    ss0        [0x7fafdc00-0x7fafdfff][0m
+[0m[DEBUG]    stub0      [0x7faf6000-0x7faf619f][0m
+[0m
+[0m[DEBUG]  CPU 1[0m
+[0m[DEBUG]    ss1        [0x7fafd800-0x7fafdbff][0m
+[0m[DEBUG]    stub1      [0x7faf5c00-0x7faf5d9f][0m
+[0m
+[0m[DEBUG]  CPU 2[0m
+[0m[DEBUG]    ss2        [0x7fafd400-0x7fafd7ff][0m
+[0m[DEBUG]    stub2      [0x7faf5800-0x7faf599f][0m
+[0m
+[0m[DEBUG]  CPU 3[0m
+[0m[DEBUG]    ss3        [0x7fafd000-0x7fafd3ff][0m
+[0m[DEBUG]    stub3      [0x7faf5400-0x7faf559f][0m
+[0m
+[0m[DEBUG]  stacks       [0x7f800000-0x7f800fff][0m
+[0m[DEBUG]  Loading module at 0x7fafe000 with entry 0x7fafe725. filesize: 0x1710 memsize: 0x1770[0m
+[0m[DEBUG]  Processing 65 relocs. Offset value of 0x7fafe000[0m
+[0m[DEBUG]  Loading module at 0x7faf6000 with entry 0x7faf6000. filesize: 0x1a0 memsize: 0x1a0[0m
+[0m[DEBUG]  Processing 9 relocs. Offset value of 0x7faf6000[0m
+[0m[DEBUG]  smm_module_setup_stub: stack_top = 0x7f801000[0m
+[0m[DEBUG]  smm_module_setup_stub: per cpu stack_size = 0x400[0m
+[0m[DEBUG]  smm_module_setup_stub: runtime.smm_size = 0x300000[0m
+[0m[DEBUG]  SMM Module: placing smm entry code at 7faf5c00,  cpu # 0x1[0m
+[0m[DEBUG]  SMM Module: placing smm entry code at 7faf5800,  cpu # 0x2[0m
+[0m[DEBUG]  SMM Module: placing smm entry code at 7faf5400,  cpu # 0x3[0m
+[0m[DEBUG]  SMM Module: stub loaded at 7faf6000. Will call 0x7fafe725[0m
+[0m[DEBUG]  SMI_STS: PM1 [0m
+[0m[DEBUG]  WAK PWRBTN TMROF smm_do_relocation : curr_smbase 0x30000 perm_smbase 0x7faee000, cpu = 0[0m
+[0m[DEBUG]  In relocation handler: CPU 0[0m
+[0m[DEBUG]  New SMBASE=0x7faee000 IEDBASE=0x7fc00000[0m
+[0m[DEBUG]  Writing SMRR. base = 0x7f800006, mask=0xff800800[0m
+[0m[DEBUG]  Relocation complete.[0m
+[0m[INFO ]  microcode: Update skipped, already up-to-date[0m
+[0m[INFO ]  smm_do_relocation : curr_smbase 0x30000 perm_smbase 0x7faedc00, cpu = 1[0m
+[0m[DEBUG]  In relocation handler: CPU 1[0m
+[0m[DEBUG]  New SMBASE=0x7faedc00 IEDBASE=0x7fc00000[0m
+[0m[DEBUG]  Writing SMRR. base = 0x7f800006, mask=0xff800800[0m
+[0m[DEBUG]  Relocation complete.[0m
+[0m[INFO ]  microcode: Update skipped, already up-to-date[0m
+[0m[INFO ]  smm_do_relocation : curr_smbase 0x30000 perm_smbase 0x7faed400, cpu = 3[0m
+[0m[DEBUG]  In relocation handler: CPU 3[0m
+[0m[DEBUG]  New SMBASE=0x7faed400 IEDBASE=0x7fc00000[0m
+[0m[DEBUG]  Writing SMRR. base = 0x7f800006, mask=0xff800800[0m
+[0m[DEBUG]  Relocation complete.[0m
+[0m[INFO ]  microcode: Update skipped, already up-to-date[0m
+[0m[INFO ]  smm_do_relocation : curr_smbase 0x30000 perm_smbase 0x7faed800, cpu = 2[0m
+[0m[DEBUG]  In relocation handler: CPU 2[0m
+[0m[DEBUG]  New SMBASE=0x7faed800 IEDBASE=0x7fc00000[0m
+[0m[DEBUG]  Writing SMRR. base = 0x7f800006, mask=0xff800800[0m
+[0m[DEBUG]  Relocation complete.[0m
+[0m[INFO ]  microcode: Update skipped, already up-to-date[0m
+[0m[INFO ]  Initializing CPU #0[0m
+[0m[DEBUG]  CPU: vendor Intel device 306c3[0m
+[0m[DEBUG]  CPU: family 06, model 3c, stepping 03[0m
+[0m[DEBUG]  VMX status: enabled[0m
+[0m[DEBUG]  IA32_FEATURE_CONTROL status: locked[0m
+[0m[DEBUG]  cpu: energy policy set to 6[0m
+[0m[INFO ]  Turbo is unavailable[0m
+[0m[INFO ]  CPU #0 initialized[0m
+[0m[INFO ]  Initializing CPU #1[0m
+[0m[INFO ]  Initializing CPU #2[0m
+[0m[INFO ]  Initializing CPU #3[0m
+[0m[DEBUG]  CPU: vendor Intel device 306c3[0m
+[0m[DEBUG]  CPU: family 06, model 3c, stepping 03[0m
+[0m[DEBUG]  CPU: vendor Intel device 306c3[0m
+[0m[DEBUG]  CPU: family 06, model 3c, stepping 03[0m
+[0m[DEBUG]  VMX status: enabled[0m
+[0m[DEBUG]  VMX status: enabled[0m
+[0m[DEBUG]  IA32_FEATURE_CONTROL status: locked[0m
+[0m[DEBUG]  IA32_FEATURE_CONTROL status: locked[0m
+[0m[DEBUG]  cpu: energy policy set to 6[0m
+[0m[INFO ]  CPU #2 initialized[0m
+[0m[DEBUG]  cpu: energy policy set to 6[0m
+[0m[INFO ]  CPU #3 initialized[0m
+[0m[DEBUG]  CPU: vendor Intel device 306c3[0m
+[0m[DEBUG]  CPU: family 06, model 3c, stepping 03[0m
+[0m[DEBUG]  VMX status: enabled[0m
+[0m[DEBUG]  IA32_FEATURE_CONTROL status: locked[0m
+[0m[DEBUG]  cpu: energy policy set to 6[0m
+[0m[INFO ]  CPU #1 initialized[0m
+[0m[INFO ]  bsp_do_flight_plan done after 441 msecs.[0m
+[0m[DEBUG]  CPU: frequency set to 3500[0m
+[0m[DEBUG]  Enabling SMIs.[0m
+[0m[DEBUG]  Locking SMM.[0m
+[0m[DEBUG]  MTRR: TEMPORARY Physical address space:[0m
+[0m[DEBUG]  0x0000000000000000 - 0x000000000009ffff size 0x000a0000 type 6[0m
+[0m[DEBUG]  0x00000000000a0000 - 0x00000000000bffff size 0x00020000 type 0[0m
+[0m[DEBUG]  0x00000000000c0000 - 0x000000007fffffff size 0x7ff40000 type 6[0m
+[0m[DEBUG]  0x0000000080000000 - 0x00000000ff7fffff size 0x7f800000 type 0[0m
+[0m[DEBUG]  0x00000000ff800000 - 0x00000000ffffffff size 0x00800000 type 5[0m
+[0m[DEBUG]  0x0000000100000000 - 0x000000067bdfffff size 0x57be00000 type 6[0m
+[0m[DEBUG]  MTRR: default type WB/UC MTRR counts: 9/5.[0m
+[0m[DEBUG]  MTRR: UC selected as default type.[0m
+[0m[DEBUG]  MTRR: 0 base 0x0000000000000000 mask 0x0000007f80000000 type 6[0m
+[0m[DEBUG]  MTRR: 1 base 0x00000000ff800000 mask 0x0000007fff800000 type 5[0m
+[0m[DEBUG]  MTRR: 2 base 0x0000000100000000 mask 0x0000007f00000000 type 6[0m
+[0m[DEBUG]  MTRR: 3 base 0x0000000200000000 mask 0x0000007e00000000 type 6[0m
+[0m[DEBUG]  MTRR: 4 base 0x0000000400000000 mask 0x0000007c00000000 type 6[0m
+[0m[DEBUG]  CPU_CLUSTER: 0 init finished in 843 msecs[0m
+[0m[DEBUG]  PCI: 00:00:00.0 init[0m
+[0m[DEBUG]  Disabling PEG12.[0m
+[0m[DEBUG]  Disabling PEG11.[0m
+[0m[DEBUG]  Disabling "device 4".[0m
+[0m[DEBUG]  Disabling "device 7".[0m
+[0m[DEBUG]  Set BIOS_RESET_CPL[0m
+[0m[DEBUG]  CPU TDP: 54 Watts[0m
+[0m[DEBUG]  PCI: 00:00:00.0 init finished in 20 msecs[0m
+[0m[DEBUG]  PCI: 00:00:01.0 init[0m
+[0m[DEBUG]  PCI: 00:00:01.0 init finished in 0 msecs[0m
+[0m[DEBUG]  PCI: 00:00:02.0 init[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'vbt.bin' @0x497c0 size 0x5a3 in mcache @0x7f7dd1e4[0m
+[0m[INFO ]  Found a VBT of 4409 bytes[0m
+[0m[INFO ]  GMA: Found VBT in CBFS[0m
+[0m[INFO ]  GMA: Found valid VBT in CBFS[0m
+[0m[DEBUG]  GT Power Management Init[0m
+[0m[DEBUG]  GT Power Management Init (post VBIOS)[0m
+[0m[DEBUG]  PCI: 00:00:02.0 init finished in 39 msecs[0m
+[0m[DEBUG]  PCI: 00:00:03.0 init[0m
+[0m[DEBUG]  Mini-HD: base = 0xdfbcc000[0m
+[0m[DEBUG]  HDA: No codec![0m
+[0m[DEBUG]  PCI: 00:00:03.0 init finished in 57 msecs[0m
+[0m[DEBUG]  PCI: 00:00:14.0 init[0m
+[0m[DEBUG]  PCI: 00:00:14.0 init finished in 0 msecs[0m
+[0m[DEBUG]  PCI: 00:00:16.0 init[0m
+[0m[DEBUG]  ME: FW Partition Table      : OK[0m
+[0m[DEBUG]  ME: Bringup Loader Failure  : NO[0m
+[0m[DEBUG]  ME: Firmware Init Complete  : NO[0m
+[0m[DEBUG]  ME: Manufacturing Mode      : YES[0m
+[0m[DEBUG]  ME: Boot Options Present    : NO[0m
+[0m[DEBUG]  ME: Update In Progress      : NO[0m
+[0m[DEBUG]  ME: Current Working State   : Initializing[0m
+[0m[DEBUG]  ME: Current Operation State : Bring up[0m
+[0m[DEBUG]  ME: Current Operation Mode  : Debug[0m
+[0m[DEBUG]  ME: Error Code              : No Error[0m
+[0m[DEBUG]  ME: Progress Phase          : BUP Phase[0m
+[0m[DEBUG]  ME: Power Management Event  : Clean Moff->Mx wake[0m
+[0m[DEBUG]  ME: Progress Phase State    : 0x4d[0m
+[1;7m[CRIT ]  intel_me_path: mbp is not ready![0m
+[1m[NOTE ]  ME: BIOS path: Error[0m
+[7m[ERROR]  ME: MBP not ready[0m
+[0m[DEBUG]  PCI: 00:00:16.0 init finished in 73 msecs[0m
+[0m[DEBUG]  PCI: 00:00:19.0 init[0m
+[0m[DEBUG]  PCI: 00:00:19.0 init finished in 0 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1a.0 init[0m
+[0m[DEBUG]  EHCI: Setting up controller.. done.[0m
+[0m[DEBUG]  PCI: 00:00:1a.0 init finished in 4 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 init[0m
+[0m[DEBUG]  Azalia: base = 0xdfbc8000[0m
+[0m[DEBUG]  Azalia: codec_mask = 01[0m
+[0m[DEBUG]  azalia_audio: initializing codec #0...[0m
+[0m[DEBUG]  azalia_audio:  - vendor/device id: 0x10ec0280[0m
+[0m[DEBUG]  azalia_audio:  - verb size: 52[0m
+[0m[DEBUG]  azalia_audio:  - verb loaded[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 init finished in 32 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 init[0m
+[0m[DEBUG]  Initializing PCH PCIe bridge.[0m
+[0m[DEBUG]  PCI: 00:00:1c.0 init finished in 4 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1d.0 init[0m
+[0m[DEBUG]  EHCI: Setting up controller.. done.[0m
+[0m[DEBUG]  PCI: 00:00:1d.0 init finished in 4 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 init[0m
+[0m[DEBUG]  pch: lpc_init[0m
+[0m[DEBUG]  IOAPIC: Initializing IOAPIC at fec00000[0m
+[0m[DEBUG]  IOAPIC: ID = 0x00[0m
+[0m[DEBUG]  IOAPIC: 24 interrupts[0m
+[0m[DEBUG]  IOAPIC: Clearing IOAPIC at fec00000[0m
+[0m[DEBUG]  IOAPIC: Bootstrap Processor Local APIC = 0x00[0m
+[0m[INFO ]  Set power off after power failure.[0m
+[0m[INFO ]  NMI sources disabled.[0m
+[0m[DEBUG]  LynxPoint H PM init[0m
+[0m[DEBUG]  RTC: failed = 0x0[0m
+[0m[DEBUG]  RTC Init[0m
+[0m[DEBUG]  apm_control: Disabling ACPI.[0m
+[0m[DEBUG]  APMC done.[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 init finished in 48 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 init[0m
+[0m[DEBUG]  SATA: Initializing...[0m
+[0m[DEBUG]  SATA: Controller in AHCI mode.[0m
+[0m[DEBUG]  ABAR: 0xdfbc6000[0m
+[0m[DEBUG]  PCI: 00:00:1f.2 init finished in 10 msecs[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 init[0m
+[0m[DEBUG]  PCI: 00:00:1f.3 init finished in 0 msecs[0m
+[0m[DEBUG]  PNP: 002e.0 init[0m
+[0m[DEBUG]  PNP: 002e.0 init finished in 0 msecs[0m
+[0m[DEBUG]  PNP: 002e.1 init[0m
+[0m[DEBUG]  PNP: 002e.1 init finished in 0 msecs[0m
+[0m[DEBUG]  PNP: 002e.7 init[0m
+[0m[DEBUG]  PNP: 002e.7 init finished in 0 msecs[0m
+[0m[DEBUG]  PNP: 002e.c init[0m
+[0m[DEBUG]  PNP: 002e.c init finished in 0 msecs[0m
+[0m[DEBUG]  PNP: 002e.a init[0m
+[0m[DEBUG]  PNP: 002e.a init finished in 0 msecs[0m
+[0m[INFO ]  Devices initialized[0m
+[0m[DEBUG]  BS: BS_DEV_INIT run times (exec / console): 284 / 1032 ms[0m
+[0m[DEBUG]  TPM: Startup[0m
+[0m[DEBUG]  TPM: command 0x99 returned 0x0[0m
+[0m[DEBUG]  TPM: Asserting physical presence[0m
+[0m[DEBUG]  TPM: command 0x4000000a returned 0x0[0m
+[0m[DEBUG]  TPM: command 0x65 returned 0x0[0m
+[0m[DEBUG]  TPM: flags disable=0, deactivated=0, nvlocked=1[0m
+[0m[INFO ]  TPM: setup succeeded[0m
+[0m[DEBUG]  clear_memory: Clearing DRAM 0000000000000000-0000000000005000[0m
+[7m[ERROR]  Null dereference at eip: 0x7f6a867d[0m
+[0m[DEBUG]  clear_memory: Clearing DRAM 000000000000a000-00000000000a0000[0m
+[0m[DEBUG]  clear_memory: Clearing DRAM 00000000000c0000-000000007f66f000[0m
+[0m[DEBUG]  clear_memory: Clearing DRAM 000000007f800000-0000000080000000[0m
+[0m[DEBUG]  clear_memory: Clearing DRAM 0000000100000000-000000067be00000[0m
+[0m[DEBUG]  memset_pae: Using virtual address 0x00400000 as scratchpad[0m
+[0m[DEBUG]  init_pae_pagetables: Using address 0x00005000 for page tables[0m
+[0m[DEBUG]  clear_memory: Clearing DRAM 0000000000005000-000000000000a000[0m
+[0m[DEBUG]  BS: BS_DEV_INIT exit times (exec / console): 1484 / 90 ms[0m
+[0m[INFO ]  Finalize devices...[0m
+[0m[DEBUG]  PCI: 00:00:00.0 final[0m
+[0m[DEBUG]  PCI: 00:00:16.0 final[0m
+[0m[INFO ]  ME: MBP cleared[0m
+[0m[DEBUG]  PCI: 00:00:1b.0 final[0m
+[0m[DEBUG]  PCI: 00:00:1f.0 final[0m
+[0m[DEBUG]  flash size 0x2800000 bytes[0m
+[0m[INFO ]  SF: Detected 00 0000 with sector size 0x1000, total 0x2800000[0m
+[7m[ERROR]  SF size 0x2800000 does not correspond to CONFIG_ROM_SIZE 0xc00000!![0m
+[0m[DEBUG]  apm_control: Finalizing SMM.[0m
+[0m[DEBUG]  APMC done.[0m
+[0m[INFO ]  Devices finalized[0m
+[0m[DEBUG]  BS: BS_POST_DEVICE run times (exec / console): 1 / 48 ms[0m
+[0m[DEBUG]  OptiPlex 9020 late HWM init[0m
+[0m[DEBUG]  GPIO chassis type = 0xd[0m
+[0m[DEBUG]  Chassis type = 0x6[0m
+[0m[DEBUG]  Temp target = 0x81[0m
+[0m[DEBUG]  Package power = 0x10[0m
+[0m[DEBUG]  BS: BS_POST_DEVICE exit times (exec / console): 8 / 18 ms[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'fallback/dsdt.aml' @0x47640 size 0x2125 in mcache @0x7f7dd1b8[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[1;4m[WARN ]  CBFS: 'fallback/slic' not found.[0m
+[0m[INFO ]  ACPI: Writing ACPI tables at 7f643000.[0m
+[0m[DEBUG]  ACPI:    * FACS[0m
+[0m[DEBUG]  ACPI:    * FACP[0m
+[0m[DEBUG]  ACPI: added table 1/32, length now 44[0m
+[0m[DEBUG]  Found 1 CPU(s) with 4 core(s) each.[0m
+[0m[DEBUG]  PSS: 3500MHz power 54000 control 0x2300 status 0x2300[0m
+[0m[DEBUG]  PSS: 2800MHz power 39787 control 0x1c00 status 0x1c00[0m
+[0m[DEBUG]  PSS: 2400MHz power 32477 control 0x1800 status 0x1800[0m
+[0m[DEBUG]  PSS: 2000MHz power 25777 control 0x1400 status 0x1400[0m
+[0m[DEBUG]  PSS: 1600MHz power 19619 control 0x1000 status 0x1000[0m
+[0m[DEBUG]  PSS: 1200MHz power 13943 control 0xc00 status 0xc00[0m
+[0m[DEBUG]  PSS: 800MHz power 8815 control 0x800 status 0x800[0m
+[0m[DEBUG]  PSS: 3500MHz power 54000 control 0x2300 status 0x2300[0m
+[0m[DEBUG]  PSS: 2800MHz power 39787 control 0x1c00 status 0x1c00[0m
+[0m[DEBUG]  PSS: 2400MHz power 32477 control 0x1800 status 0x1800[0m
+[0m[DEBUG]  PSS: 2000MHz power 25777 control 0x1400 status 0x1400[0m
+[0m[DEBUG]  PSS: 1600MHz power 19619 control 0x1000 status 0x1000[0m
+[0m[DEBUG]  PSS: 1200MHz power 13943 control 0xc00 status 0xc00[0m
+[0m[DEBUG]  PSS: 800MHz power 8815 control 0x800 status 0x800[0m
+[0m[DEBUG]  PSS: 3500MHz power 54000 control 0x2300 status 0x2300[0m
+[0m[DEBUG]  PSS: 2800MHz power 39787 control 0x1c00 status 0x1c00[0m
+[0m[DEBUG]  PSS: 2400MHz power 32477 control 0x1800 status 0x1800[0m
+[0m[DEBUG]  PSS: 2000MHz power 25777 control 0x1400 status 0x1400[0m
+[0m[DEBUG]  PSS: 1600MHz power 19619 control 0x1000 status 0x1000[0m
+[0m[DEBUG]  PSS: 1200MHz power 13943 control 0xc00 status 0xc00[0m
+[0m[DEBUG]  PSS: 800MHz power 8815 control 0x800 status 0x800[0m
+[0m[DEBUG]  PSS: 3500MHz power 54000 control 0x2300 status 0x2300[0m
+[0m[DEBUG]  PSS: 2800MHz power 39787 control 0x1c00 status 0x1c00[0m
+[0m[DEBUG]  PSS: 2400MHz power 32477 control 0x1800 status 0x1800[0m
+[0m[DEBUG]  PSS: 2000MHz power 25777 control 0x1400 status 0x1400[0m
+[0m[DEBUG]  PSS: 1600MHz power 19619 control 0x1000 status 0x1000[0m
+[0m[DEBUG]  PSS: 1200MHz power 13943 control 0xc00 status 0xc00[0m
+[0m[DEBUG]  PSS: 800MHz power 8815 control 0x800 status 0x800[0m
+[0m[DEBUG]  Generating ACPI PIRQ entries[0m
+[0m[INFO ]  \_SB_.PCI0.TPM: LPC TPM PNP: 0c31.0[0m
+[0m[DEBUG]  ACPI:    * SSDT[0m
+[0m[DEBUG]  ACPI: added table 2/32, length now 52[0m
+[0m[DEBUG]  ACPI:    * MCFG[0m
+[0m[DEBUG]  ACPI: added table 3/32, length now 60[0m
+[0m[DEBUG]  TCPA log created at 0x7f633000[0m
+[0m[DEBUG]  ACPI:    * TCPA[0m
+[0m[DEBUG]  ACPI: added table 4/32, length now 68[0m
+[0m[DEBUG]  IOAPIC: 24 interrupts[0m
+[0m[DEBUG]  ACPI:    * APIC[0m
+[0m[DEBUG]  ACPI: added table 5/32, length now 76[0m
+[0m[DEBUG]  ACPI:    * SPCR[0m
+[0m[DEBUG]  ACPI: added table 6/32, length now 84[0m
+[0m[DEBUG]  current = 7f646a90[0m
+[0m[DEBUG]  ACPI:    * HPET[0m
+[0m[DEBUG]  ACPI: added table 7/32, length now 92[0m
+[0m[DEBUG]  current = 7f646ad0[0m
+[0m[INFO ]  ACPI: done.[0m
+[0m[DEBUG]  ACPI tables: 15056 bytes.[0m
+[0m[DEBUG]  smbios_write_tables: 7f62b000[0m
+[0m[DEBUG]  SMBIOS firmware version is set to coreboot_version: '26.01rev1'[0m
+[0m[INFO ]  Create SMBIOS type 16[0m
+[0m[INFO ]  Create SMBIOS type 17[0m
+[0m[INFO ]  Create SMBIOS type 20[0m
+[0m[DEBUG]  SMBIOS tables: 1183 bytes.[0m
+[0m[DEBUG]  Writing table forward entry at 0x00000500[0m
+[0m[DEBUG]  Wrote coreboot table at: 0x00000500, 0x10 bytes, checksum 1078[0m
+[0m[DEBUG]  Writing coreboot table at 0x7f667000[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'cmos_layout.bin' @0x49f00 size 0x35c in mcache @0x7f7dd23c[0m
+[0m[DEBUG]   0. 0000000000000000-0000000000000fff: CONFIGURATION TABLES[0m
+[0m[DEBUG]   1. 0000000000001000-000000000009ffff: RAM[0m
+[0m[DEBUG]   2. 00000000000a0000-00000000000f5fff: RESERVED[0m
+[0m[DEBUG]   3. 00000000000f6000-00000000000f6fff: CONFIGURATION TABLES[0m
+[0m[DEBUG]   4. 00000000000f7000-00000000000fffff: RESERVED[0m
+[0m[DEBUG]   5. 0000000000100000-000000007f62afff: RAM[0m
+[0m[DEBUG]   6. 000000007f62b000-000000007f683fff: CONFIGURATION TABLES[0m
+[0m[DEBUG]   7. 000000007f684000-000000007f7ccfff: RAMSTAGE[0m
+[0m[DEBUG]   8. 000000007f7cd000-000000007f7fffff: CONFIGURATION TABLES[0m
+[0m[DEBUG]   9. 000000007f800000-00000000841fffff: RESERVED[0m
+[0m[DEBUG]  10. 00000000f0000000-00000000f3ffffff: RESERVED[0m
+[0m[DEBUG]  11. 00000000fed10000-00000000fed19fff: RESERVED[0m
+[0m[DEBUG]  12. 00000000fed40000-00000000fed44fff: RESERVED[0m
+[0m[DEBUG]  13. 00000000fed80000-00000000fed84fff: RESERVED[0m
+[0m[DEBUG]  14. 0000000100000000-000000067bdfffff: RAM[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[DEBUG]  Wrote coreboot table at: 0x7f667000, 0x784 bytes, checksum 552e[0m
+[0m[DEBUG]  coreboot table: 1948 bytes.[0m
+[0m[DEBUG]  IMD ROOT    0. 0x7f7ff000 0x00001000[0m
+[0m[DEBUG]  IMD SMALL   1. 0x7f7fe000 0x00001000[0m
+[0m[DEBUG]  CONSOLE     2. 0x7f7de000 0x00020000[0m
+[0m[DEBUG]  RO MCACHE   3. 0x7f7dd000 0x00000490[0m
+[0m[DEBUG]  TIME STAMP  4. 0x7f7dc000 0x00000910[0m
+[0m[DEBUG]  MEM INFO    5. 0x7f7da000 0x000010c8[0m
+[0m[DEBUG]  AFTER CAR   6. 0x7f7cd000 0x0000d000[0m
+[0m[DEBUG]  RAMSTAGE    7. 0x7f683000 0x0014a000[0m
+[0m[DEBUG]  SMM BACKUP  8. 0x7f673000 0x00010000[0m
+[0m[DEBUG]  IGD OPREGION 9. 0x7f66f000 0x00003200[0m
+[0m[DEBUG]  COREBOOT   10. 0x7f667000 0x00008000[0m
+[0m[DEBUG]  ACPI       11. 0x7f643000 0x00024000[0m
+[0m[DEBUG]  TCPA TCGLOG12. 0x7f633000 0x00010000[0m
+[0m[DEBUG]  SMBIOS     13. 0x7f62b000 0x00008000[0m
+[0m[DEBUG]  IMD small region:[0m
+[0m[DEBUG]    IMD ROOT    0. 0x7f7fec00 0x00000400[0m
+[0m[DEBUG]    FMAP        1. 0x7f7feb20 0x000000e0[0m
+[0m[DEBUG]    ROMSTAGE    2. 0x7f7feb00 0x00000004[0m
+[0m[DEBUG]    ROMSTG STCK 3. 0x7f7fea40 0x000000a8[0m
+[0m[DEBUG]    ACPI GNVS   4. 0x7f7fe980 0x000000b0[0m
+[0m[DEBUG]  BS: BS_WRITE_TABLES run times (exec / console): 0 / 546 ms[0m
+[0m[DEBUG]  Starting cbfs_boot_device[0m
+[0m[INFO ]  CBFS: Found 'fallback/payload' @0xaf140 size 0x11a50 in mcache @0x7f7dd2cc[0m
+[0m[DEBUG]  Checking segment from ROM address 0xff8c016c[0m
+[0m[DEBUG]  Payload being loaded at below 1MiB without region being marked as RAM usable.[0m
+[0m[DEBUG]  Checking segment from ROM address 0xff8c0188[0m
+[0m[DEBUG]  Loading segment from ROM address 0xff8c016c[0m
+[0m[DEBUG]    code (compression=1)[0m
+[0m[DEBUG]    New segment dstaddr 0x000de620 memsize 0x219e0 srcaddr 0xff8c01a4 filesize 0x11a18[0m
+[0m[DEBUG]  Loading Segment: addr: 0x000de620 memsz: 0x00000000000219e0 filesz: 0x0000000000011a18[0m
+[0m[DEBUG]  using LZMA[0m
+[0m[DEBUG]  Loading segment from ROM address 0xff8c0188[0m
+[0m[DEBUG]    Entry Point 0x000fd260[0m
+[0m[DEBUG]  BS: BS_PAYLOAD_LOAD run times (exec / console): 6 / 70 ms[0m
+[0m[DEBUG]  ICH-NM10-PCH: watchdog disabled[0m
+[0m[DEBUG]  Jumping to boot code at 0x000fd260(0x7f667000)[0m
+¿ßŸÿÿÿÿÿŸž  ÕÕ¿Š@ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
