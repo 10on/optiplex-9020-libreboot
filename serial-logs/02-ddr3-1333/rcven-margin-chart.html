@@ -1,0 +1,336 @@
+<title>Запас RcvEn</title>
+<style>
+.viz-root{
+  color-scheme: light;
+  --surface:      #fcfcfb;
+  --page:         #f9f9f7;
+  --ink:          #0b0b0b;
+  --ink-2:        #52514e;
+  --muted:        #898781;
+  --grid:         #e1e0d9;
+  --baseline:     #c3c2b7;
+  --good:         #0ca30c;
+  --critical:     #d03b3b;
+  --track:        #b9c4d6;
+  --border:       rgba(11,11,11,0.10);
+  --chip-good-bg:    #e6f6e6;
+  --chip-crit-bg:    #fbe9e9;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    color-scheme: dark;
+    --surface:      #1a1a19;
+    --page:         #0d0d0d;
+    --ink:          #ffffff;
+    --ink-2:        #c3c2b7;
+    --muted:        #898781;
+    --grid:         #2c2c2a;
+    --baseline:     #383835;
+    --good:         #0ca30c;
+    --critical:     #e66767;
+    --track:        #3a475c;
+    --border:       rgba(255,255,255,0.10);
+    --chip-good-bg:    #123312;
+    --chip-crit-bg:    #3a1414;
+  }
+}
+:root[data-theme="dark"] .viz-root{
+  color-scheme: dark;
+  --surface:      #1a1a19;
+  --page:         #0d0d0d;
+  --ink:          #ffffff;
+  --ink-2:        #c3c2b7;
+  --muted:        #898781;
+  --grid:         #2c2c2a;
+  --baseline:     #383835;
+  --good:         #0ca30c;
+  --critical:     #e66767;
+  --track:        #3a475c;
+  --border:       rgba(255,255,255,0.10);
+  --chip-good-bg:    #123312;
+  --chip-crit-bg:    #3a1414;
+}
+
+*{box-sizing:border-box}
+body{background:var(--page)}
+.viz-root{
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  max-width: 900px;
+  margin: 0 auto;
+  padding-block: 32px 40px;
+}
+.mono{ font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace; }
+
+.card{
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px clamp(16px, 4vw, 36px) 26px;
+}
+
+.eyebrow{
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  margin: 0 0 10px;
+}
+h1{
+  font-size: clamp(20px, 3.4vw, 26px);
+  line-height: 1.25;
+  margin: 0 0 8px;
+  text-wrap: balance;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.sub{
+  color: var(--ink-2);
+  font-size: 14.5px;
+  line-height: 1.55;
+  max-width: 62ch;
+  margin: 0 0 26px;
+}
+.sub b{ color: var(--ink); font-weight: 600; }
+
+.chartwrap{ position: relative; }
+svg{ display:block; width:100%; height:auto; overflow: visible; }
+
+.axislabel{ fill: var(--muted); font-size: 11px; font-family: "JetBrains Mono", ui-monospace, monospace; }
+.gridline{ stroke: var(--grid); stroke-width: 1; }
+.baseline{ stroke: var(--baseline); stroke-width: 1; }
+.threshold{ stroke: var(--critical); stroke-width: 1.5; stroke-dasharray: 4 4; opacity: .55; }
+.thresholdlabel{ fill: var(--critical); font-size: 11px; font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 600; }
+
+.track{ fill:none; stroke: var(--track); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.dot{ stroke: var(--surface); stroke-width: 2; cursor: pointer; }
+.dot.ok{ fill: var(--good); }
+.dot.fail{ fill: var(--critical); }
+.hit{ fill: transparent; cursor: pointer; }
+
+.pointlabel{ font-size: 11px; font-weight: 700; font-family: "JetBrains Mono", ui-monospace, monospace; }
+.pointlabel.ok{ fill: var(--good); }
+.pointlabel.fail{ fill: var(--critical); }
+
+.xtick{ fill: var(--muted); font-size: 10.5px; }
+
+.eventline{ stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 2 3; opacity: .45; }
+.eventlabel{ fill: var(--ink-2); font-size: 10.5px; font-weight: 600; }
+
+.legend{
+  display:flex; flex-wrap: wrap; gap: 18px 26px;
+  margin-top: 22px; padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 13px; color: var(--ink-2);
+}
+.legend .item{ display:flex; align-items:center; gap: 8px; }
+.legend .sw{ width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.legend .sw.ok{ background: var(--good); }
+.legend .sw.fail{ background: var(--critical); }
+.legend .sw.line{ width: 16px; height: 0; border-top: 2px dashed var(--critical); opacity:.6; border-radius:0; }
+
+.tooltip{
+  position:absolute; pointer-events:none; z-index:5;
+  background: var(--ink); color: var(--surface);
+  font-size: 12.5px; line-height:1.5;
+  padding: 8px 11px; border-radius: 8px;
+  transform: translate(-50%, calc(-100% - 12px));
+  opacity: 0; transition: opacity .1s ease;
+  white-space: nowrap;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+.tooltip b{ font-weight:700; }
+.tooltip .status-ok{ color:#7ee787; }
+.tooltip .status-fail{ color:#ff9b9b; }
+.tooltip.show{ opacity: 1; }
+
+details.tablewrap{ margin-top: 18px; }
+details.tablewrap summary{
+  cursor:pointer; font-size: 12.5px; color: var(--muted);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  user-select:none;
+}
+table.datatable{
+  width:100%; border-collapse: collapse; margin-top: 12px; font-size: 12.5px;
+}
+table.datatable th, table.datatable td{
+  text-align:left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--grid);
+  font-variant-numeric: tabular-nums;
+}
+table.datatable th{ color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+table.datatable td.status-ok{ color: var(--good); font-weight:600; }
+table.datatable td.status-fail{ color: var(--critical); font-weight:600; }
+
+.foot{
+  margin-top: 16px; font-size: 12px; color: var(--muted); line-height: 1.6;
+}
+.foot code{ font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11.5px; }
+
+@media (max-width: 480px){
+  .xtick{ display:none }
+}
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&display=swap">
+
+<div class="viz-root">
+  <div class="card">
+    <p class="eyebrow">Dell OptiPlex 9020 SFF · Libreboot native raminit</p>
+    <h1>Запас по времени на приёме данных держался у самого порога отказа</h1>
+    <p class="sub">
+      Ширина «высокой области» для канала&nbsp;0, байта&nbsp;5 (шаг&nbsp;<span class="mono">RCVET</span>
+      обучения памяти) — минимум среди рангов в каждой попытке загрузки, по логу консоли <span class="mono">COM1, 115200 8N1</span>.
+      Порог отказа — <b>≤32</b>. Снижение частоты память не поправило; поправила переустановка планок.
+    </p>
+
+    <div class="chartwrap" id="chartwrap">
+      <svg id="chart" viewBox="0 0 860 340" role="img" aria-label="Ширина окна RcvEn по попыткам загрузки"></svg>
+      <div class="tooltip" id="tooltip"></div>
+    </div>
+
+    <div class="legend">
+      <div class="item"><span class="sw ok"></span> Обучение памяти прошло (width&nbsp;&gt;32)</div>
+      <div class="item"><span class="sw fail"></span> Отказ RCVET (width&nbsp;=32)</div>
+      <div class="item"><span class="sw line"></span> Порог отказа</div>
+    </div>
+
+    <details class="tablewrap">
+      <summary>Показать как таблицу</summary>
+      <table class="datatable" id="datatable"></table>
+    </details>
+
+    <p class="foot">
+      Источник — серийные логи <code>coreboot romstage</code>, собранные 21–23 сентября 2026.
+      Каждая точка — отдельная холодная загрузка; между попытками менялись частота DRAM (патч
+      <code>DRAM_TCK_FLOOR</code>) и физическая раскладка модулей памяти.
+    </p>
+  </div>
+</div>
+
+<script>
+(function(){
+  const data = [
+    {label:"800 МГц · №1",                    sub:"3×8 ГБ", width:32, status:"fail"},
+    {label:"800 МГц · №2",                    sub:"4 ГБ в проблемном слоте", width:32, status:"fail"},
+    {label:"800 МГц · №3",                    sub:"4 ГБ переставлена", width:32, status:"fail"},
+    {label:"666 МГц · №1",                    sub:"после патча частоты", width:32, status:"fail"},
+    {label:"666 МГц · 2 планки",              sub:"16 ГБ", width:40, status:"ok"},
+    {label:"666 МГц · 3 планки",              sub:"24 ГБ", width:40, status:"ok"},
+    {label:"666 МГц · 4×(8+4+8+8)",           sub:"28 ГБ", width:40, status:"ok"},
+    {label:"666 МГц · 4×8 ГБ",                sub:"32 ГБ", width:40, status:"ok"},
+    {label:"666 МГц · 4×(8+4+8+8) №2",        sub:"28 ГБ, другие слоты", width:40, status:"ok"},
+  ];
+
+  const W = 860, H = 340;
+  const padL = 40, padR = 20, padT = 36, padB = 56;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  const yMax = 64, yMin = 0;
+  const threshold = 32;
+
+  const xAt = i => padL + (plotW * i) / (data.length - 1);
+  const yAt = v => padT + plotH - (plotH * (v - yMin)) / (yMax - yMin);
+
+  const svg = document.getElementById('chart');
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (tag, attrs) => {
+    const n = document.createElementNS(NS, tag);
+    for (const k in attrs) n.setAttribute(k, attrs[k]);
+    return n;
+  };
+
+  // gridlines + y ticks
+  [0, 16, 32, 48, 64].forEach(v => {
+    const y = yAt(v);
+    svg.appendChild(el('line', {x1: padL, x2: W - padR, y1: y, y2: y, class: v === 0 ? 'baseline' : 'gridline'}));
+    const t = el('text', {x: padL - 10, y: y + 4, class: 'axislabel', 'text-anchor': 'end'});
+    t.textContent = v;
+    svg.appendChild(t);
+  });
+
+  // threshold line
+  const ty = yAt(threshold);
+  svg.appendChild(el('line', {x1: padL, x2: W - padR, y1: ty, y2: ty, class: 'threshold'}));
+  const tl = el('text', {x: W - padR, y: ty - 7, class: 'thresholdlabel', 'text-anchor': 'end'});
+  tl.textContent = 'порог отказа ≤32';
+  svg.appendChild(tl);
+
+  // event dividers
+  function eventLine(afterIndex, label, row){
+    const x = (xAt(afterIndex) + xAt(afterIndex + 1)) / 2;
+    svg.appendChild(el('line', {x1: x, x2: x, y1: padT + 2, y2: padT + plotH, class: 'eventline'}));
+    const t = el('text', {x: x, y: padT - 20 + row * 13, class: 'eventlabel', 'text-anchor': 'middle'});
+    t.textContent = label;
+    svg.appendChild(t);
+  }
+  eventLine(2, '↓ частота 666 МГц', 0);
+  eventLine(3, '↓ планки переставлены', 1);
+
+  // track line
+  let d = '';
+  data.forEach((p, i) => {
+    const x = xAt(i), y = yAt(p.width);
+    d += (i === 0 ? 'M' : 'L') + x + ',' + y + ' ';
+  });
+  svg.appendChild(el('path', {d, class: 'track'}));
+
+  // x tick labels (short, two lines: index + frequency group)
+  data.forEach((p, i) => {
+    const x = xAt(i);
+    const t1 = el('text', {x, y: H - 30, class: 'xtick', 'text-anchor': 'middle'});
+    t1.textContent = '#' + (i + 1);
+    svg.appendChild(t1);
+  });
+  // frequency band labels
+  const fband = el('text', {x: (xAt(0)+xAt(3))/2, y: H - 14, class: 'xtick', 'text-anchor':'middle'});
+  fband.textContent = '800 МГц'; fband.style.fontWeight = '700';
+  svg.appendChild(fband);
+  const fband2 = el('text', {x: (xAt(4)+xAt(8))/2, y: H - 14, class: 'xtick', 'text-anchor':'middle'});
+  fband2.textContent = '666 МГц'; fband2.style.fontWeight = '700';
+  svg.appendChild(fband2);
+
+  // dots + hit targets + value labels
+  const tooltip = document.getElementById('tooltip');
+  const wrap = document.getElementById('chartwrap');
+
+  data.forEach((p, i) => {
+    const x = xAt(i), y = yAt(p.width);
+    const dot = el('circle', {cx: x, cy: y, r: 5, class: 'dot ' + p.status});
+    svg.appendChild(dot);
+
+    // sparse value label: only first fail, first ok, and last point
+    if (i === 0 || i === 4 || i === data.length - 1) {
+      const lbl = el('text', {x, y: y - 12, class: 'pointlabel ' + p.status, 'text-anchor': 'middle'});
+      lbl.textContent = p.width;
+      svg.appendChild(lbl);
+    }
+
+    const hit = el('circle', {cx: x, cy: y, r: 14, class: 'hit'});
+    hit.addEventListener('mouseenter', () => showTip(x, y, p));
+    hit.addEventListener('mousemove', () => showTip(x, y, p));
+    hit.addEventListener('mouseleave', hideTip);
+    hit.addEventListener('touchstart', (e) => { e.preventDefault(); showTip(x, y, p); }, {passive:false});
+    svg.appendChild(hit);
+  });
+
+  function showTip(x, y, p){
+    const rect = svg.getBoundingClientRect();
+    const scale = rect.width / W;
+    tooltip.style.left = (x * scale) + 'px';
+    tooltip.style.top = (y * scale) + 'px';
+    tooltip.innerHTML = '<b>' + p.label + '</b><br>' + p.sub + '<br>width = <b>' + p.width + '</b> &middot; ' +
+      '<span class="status-' + p.status + '">' + (p.status === 'ok' ? 'OK' : 'FAIL') + '</span>';
+    tooltip.classList.add('show');
+  }
+  function hideTip(){ tooltip.classList.remove('show'); }
+
+  // table view
+  const table = document.getElementById('datatable');
+  let rows = '<tr><th>#</th><th>Попытка</th><th>Конфигурация</th><th>Width</th><th>Статус</th></tr>';
+  data.forEach((p, i) => {
+    rows += '<tr><td>' + (i+1) + '</td><td>' + p.label + '</td><td>' + p.sub + '</td><td>' + p.width + '</td>' +
+      '<td class="status-' + p.status + '">' + (p.status === 'ok' ? 'OK' : 'FAIL') + '</td></tr>';
+  });
+  table.innerHTML = rows;
+})();
+</script>
