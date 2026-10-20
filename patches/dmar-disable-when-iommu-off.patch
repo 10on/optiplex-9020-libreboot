@@ -1,0 +1,22 @@
+--- a/src/northbridge/intel/haswell/acpi.c
++++ b/src/northbridge/intel/haswell/acpi.c
+@@ -1,6 +1,7 @@
+ /* SPDX-License-Identifier: GPL-2.0-only */
+ 
+ #include <types.h>
++#include <option.h>
+ #include <console/console.h>
+ #include <commonlib/helpers.h>
+ #include <acpi/acpi.h>
+@@ -76,6 +77,11 @@
+ 	if (capid0_a & VTD_DISABLE)
+ 		return current;
+ 
++	/* При iommu=Disable (CMOS) не создаём DMAR вообще — Windows виснет на
++	 * i7-4790K с пустой таблицей (с i3, у которого нет VT-d, грузится). */
++	if (!get_uint_option("iommu", 1))
++		return current;
++
+ 	acpi_dmar_t *const dmar = (acpi_dmar_t *)current;
+ 	printk(BIOS_DEBUG, "ACPI:    * DMAR\n");
+ 	acpi_create_dmar(dmar, DMAR_INTR_REMAP, acpi_fill_dmar);

@@ -1,0 +1,28 @@
+--- a/src/device/pci_device.c
++++ b/src/device/pci_device.c
+@@ -1200,6 +1200,25 @@
+ 	dev->device = (id >> 16) & 0xffff;
+ 	dev->hdr_type = hdr_type;
+ 
++	/*
++	 * NVIDIA GPUs (GeForce 320M, 0x08a0, и новее) держат HDA-функцию (.1)
++	 * скрытой до записи бита 25 по офсету 0x488 в конфиг-пространстве
++	 * функции 0. Без этого coreboot видит устройство как однофункциональное
++	 * и pci_scan_bus() никогда не пробует функцию 1 — она "появляется"
++	 * только когда её включает драйвер в ОС, когда ресурсы под неё мостом
++	 * уже не зарезервированы. Аналог Linux quirk_nvidia_hda() (ровно тот
++	 * же офсет/бит/порог по ID, drivers/pci/quirks.c + include/linux/
++	 * pci_ids.h, сверено построчно).
++	 */
++	if (PCI_FUNC(devfn) == 0 && dev->vendor == PCI_VID_NVIDIA &&
++	    (class >> 24) == PCI_BASE_CLASS_DISPLAY && dev->device >= 0x08a0) {
++		u32 v488 = pci_read_config32(dev, 0x488);
++		if (!(v488 & (1 << 25))) {
++			pci_write_config32(dev, 0x488, v488 | (1 << 25));
++			dev->hdr_type = pci_read_config8(dev, PCI_HEADER_TYPE);
++		}
++	}
++
+ 	/* Class code, the upper 3 bytes of PCI_CLASS_REVISION. */
+ 	dev->class = class >> 8;
+ 
